@@ -10,6 +10,9 @@
 		<RootNamespace>ShowMeTheXAML</RootNamespace>
 		<AssemblyName>Uno.ShowMeTheXAML</AssemblyName>
 		<Title>Uno.ShowMeTheXAML</Title>
+		<!-- The Uno canaries only update packages whose authors they list (packageAuthor). Without this,
+		     the package author defaults to the package ID. -->
+		<Authors>Uno Platform</Authors>
 		<DebugSymbols>true</DebugSymbols>
 		<DebugType>full</DebugType>
 	</PropertyGroup>

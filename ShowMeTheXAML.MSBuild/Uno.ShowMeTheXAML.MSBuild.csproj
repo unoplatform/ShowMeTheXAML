@@ -3,6 +3,9 @@
 	<PropertyGroup>
 		<TargetFrameworks>netstandard2.0</TargetFrameworks>
 		<PackageId>Uno.ShowMeTheXAML.MSBuild</PackageId>
+		<!-- The Uno canaries only update packages whose authors they list (packageAuthor). Without this,
+		     the package author defaults to the package ID. -->
+		<Authors>Uno Platform</Authors>
 		<OutputType>Library</OutputType>
 		<IsTool>True</IsTool>
 		<IncludeBuildOutput>True</IncludeBuildOutput>
